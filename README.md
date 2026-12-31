@@ -17,7 +17,7 @@ How do you assess a company's financial health at a glance? This project builds 
 | Phase | Details |
 |---|---|
 | **Schema Design** | Designed a normalized financial table with 18 base columns |
-| **Feature Engineering** | Built 11 calculated columns — margins, ratios, flags, and tiers |
+| **Feature Engineering** | Built 9 calculated columns — margins, ratios, flags, and tiers |
 | **ESG Classification** | Tiered companies into High / Medium / Low / Very Low ESG |
 | **Risk Profiling** | Combined profitability and ESG into a composite risk-profit label |
 | **Outlier Detection** | Flagged revenue outliers using IQR method via window functions |
